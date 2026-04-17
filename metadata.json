@@ -1,0 +1,6 @@
+{
+  "name": "Neon Serpent & Synth",
+  "description": "A dark neon aesthetic web app containing a Snake Game combined with a Music Player featuring 3 AI-generated tracks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
